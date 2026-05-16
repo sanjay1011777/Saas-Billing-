@@ -1,13 +1,46 @@
+# =========================
+# Python
+# =========================
 venv/
-backend/venv/
+env/
+ENV/
 
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+.env.*
+
+# Python cache/testing
+.pytest_cache/
+.mypy_cache/
+
+# Logs
+*.log
+
+# =========================
+# React / Node
+# =========================
 node_modules/
 frontend/node_modules/
 
-.env
-
-__pycache__/
-
+# Build folders
 dist/
+build/
+frontend/dist/
 
-*.pyc
+# Vite cache
+.vite/
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
